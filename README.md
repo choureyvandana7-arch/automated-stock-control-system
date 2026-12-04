@@ -1,4 +1,4 @@
-#  Inventory & Stock Reorder Management System
+#  Inventory & Stock Reorder Management Systemmm
 
 ## Project Overview
 
