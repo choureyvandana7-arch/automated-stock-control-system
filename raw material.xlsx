@@ -1,1 +1,90 @@
+# **Automated Stock Control System – Theory**
 
+## **1. Introduction**
+
+An **Automated Stock Control System** is a computer-based system used to manage and monitor the stock of products in a shop, warehouse, supermarket, or business. It helps maintain records of available products, newly purchased items, sold products, and remaining quantities.
+
+The main purpose of this system is to reduce manual work, save time, avoid mistakes, and maintain accurate stock records.
+
+## **2. What Is Stock Control?**
+
+Stock control is the process of managing the quantity of goods available in a business. It ensures that sufficient products are available whenever customers need them.
+
+For example, a supermarket needs to maintain records of rice, sugar, oil, biscuits, and other products. A stock control system helps track these items.
+
+## **3. Objectives of the System**
+
+The main objectives are:
+
+1. To maintain accurate records of products.
+2. To monitor available stock quantities.
+3. To record new stock purchases.
+4. To update stock automatically after sales.
+5. To identify products that are running low.
+6. To reduce human errors and paperwork.
+7. To save time and improve business efficiency.
+
+## **4. Main Features**
+
+**Product Management:** Allows users to add, update, delete, and search for products.
+
+**Stock Management:** Keeps records of available product quantities.
+
+**Purchase Management:** Records new products purchased from suppliers.
+
+**Sales Management:** Updates the stock quantity whenever a product is sold.
+
+**Low Stock Alerts:** Identifies products whose quantities have fallen below a specified level.
+
+**Report Generation:** Generates reports about available stock, sales, and purchases.
+
+## **5. Working of the System**
+
+The Automated Stock Control System works through the following steps:
+
+1. The user enters product details, such as product name, ID, price, and quantity.
+2. The system stores the information in a database.
+3. When new products are purchased, the stock quantity increases.
+4. When products are sold, the stock quantity decreases automatically.
+5. The system checks the remaining stock.
+6. Low-stock alerts help the user identify products that need to be reordered.
+
+## **6. Advantages**
+
+- Saves time and reduces manual work.
+- Maintains accurate stock records.
+- Reduces calculation mistakes.
+- Makes product searching easier.
+- Helps prevent overstocking and stock shortages.
+- Provides quick and reliable reports.
+- Improves business management.
+
+## **7. Disadvantages**
+
+- Requires a computer or digital device.
+- Initial development may involve some cost.
+- Requires regular data backups.
+- Users may need basic computer knowledge.
+- Technical problems can temporarily interrupt the system.
+
+## **8. Technologies Used**
+
+An Automated Stock Control System can be developed using:
+
+| Technology     | Purpose                             |
+| -------------- | ----------------------------------- |
+| Python         | Programming and system development  |
+| MySQL          | Storing product and stock records   |
+| VS Code        | Writing and editing code            |
+| SQL            | Managing database information       |
+| Git and GitHub | Version control and project storage |
+
+## **9. Applications**
+
+This system can be used in supermarkets, retail shops, warehouses, pharmacies, shopping centres, and manufacturing businesses.
+
+## **10. Conclusion**
+
+The Automated Stock Control System is an important tool for modern business management. It makes stock management faster, easier, and more accurate. By automating product records, purchases, and sales, the system reduces manual effort and helps businesses make better decisions.
+
+**Project Aim:** To develop a computer-based system that efficiently manages product information, purchases, sales, and available stock using Python and MySQL.
