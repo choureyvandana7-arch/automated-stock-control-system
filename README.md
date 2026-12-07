@@ -1,6 +1,6 @@
 #  Inventory & Stock Reorder Management System
 
-## Project Overview
+# Project Overview
 
 The Inventory & Stock Reorder Management System** is an MS Excel-based project designed to manage product inventory, monitor stock availability, identify low-stock products, and calculate reorder quantities automatically.
 
@@ -99,7 +99,7 @@ Contains the project introduction, objectives, working process, formulas, featur
 | SUMIF() | Calculates inventory value by category |
 | FILTER() | Displays products that need reordering |
 
-### Important Calculations
+# Important Calculations
 
 **1. Reorder Quantity**
 
