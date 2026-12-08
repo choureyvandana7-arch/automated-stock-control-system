@@ -101,7 +101,7 @@ Contains the project introduction, objectives, working process, formulas, featur
 
 # Important Calculations
 
-**1. Reorder Quantity**
+* 1. Reorder Quantity**
 
 If Current Stock is less than or equal to Reorder Level:
 
@@ -110,13 +110,13 @@ Reorder Quantity = Target Stock - Current Stock
 Otherwise, Reorder Quantity = 0.
 # 📦 Inventory & Stock Reorder Management System
 
-## 📌 Project Overview
+# 📌 Project Overview
 
 The **Inventory & Stock Reorder Management System** is an MS Excel-based project designed to manage product inventory, monitor stock availability, identify low-stock products, and calculate reorder quantities automatically.
 
 This project helps businesses maintain proper inventory records, avoid stock shortages, and make better purchasing decisions using Excel formulas, charts, dashboards, and conditional formatting.
 
-## 🎯 Project Objectives
+# 🎯 Project Objectives
 
 - To maintain product and inventory records.
 - To monitor current stock availability.
