@@ -1,6 +1,6 @@
 # Automated Stock Control System – Theory
 
-# 1. Introduction
+# 1. Introduction .
 
 An **Automated Stock Control System** is a computer-based system used to manage and monitor the stock of products in a shop, warehouse, supermarket, or business. It helps maintain records of available products, newly purchased items, sold products, and remaining quantities.
 
@@ -12,7 +12,7 @@ Stock control is the process of managing the quantity of goods available in a bu
 
 For example, a supermarket needs to maintain records of rice, sugar, oil, biscuits, and other products. A stock control system helps track these items.
 
-## 3. Objectives of the System
+## 3. Objectives of the System .
 
 The main objectives are:
 
@@ -24,7 +24,7 @@ The main objectives are:
 6. To reduce human errors and paperwork.
 7. To save time and improve business efficiency.
 
-## 4. Main Features
+## 4. Main Features .
 
 **Product Management:** Allows users to add, update, delete, and search for products.
 
