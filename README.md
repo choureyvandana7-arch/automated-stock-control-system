@@ -283,13 +283,11 @@ Through this project, I learned how to:
 - Organize and analyze inventory data.
 - Manage project files using GitHub.
 
-## 🏁 Conclusion
+## 🏁 Conclusion .
 
 The Inventory & Stock Reorder Management System provides an efficient way to monitor inventory, identify stock shortages, calculate reorder quantities, and track purchase records.
 
 By using Excel formulas, charts, and dashboards, this project makes inventory management easier, more organized, and more effective.
-
----
 
 **Project Name:** Inventory & Stock Reorder Management System  
 **Technology:** Microsoft Excel  
