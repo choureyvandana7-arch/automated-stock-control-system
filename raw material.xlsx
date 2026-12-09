@@ -38,7 +38,7 @@ The main objectives are:
 
 **Report Generation:** Generates reports about available stock, sales, and purchases.
 
-## 5. Working of the System
+## 5. Working of the System .
 
 The Automated Stock Control System works through the following steps:
 
@@ -49,7 +49,7 @@ The Automated Stock Control System works through the following steps:
 5. The system checks the remaining stock.
 6. Low-stock alerts help the user identify products that need to be reordered.
 
-## 6. Advantages
+## 6. Advantages .
 
 - Saves time and reduces manual work.
 - Maintains accurate stock records.
@@ -59,7 +59,7 @@ The Automated Stock Control System works through the following steps:
 - Provides quick and reliable reports.
 - Improves business management.
 
-## 7. Disadvantages
+## 7. Disadvantages.
 
 - Requires a computer or digital device.
 - Initial development may involve some cost.
@@ -67,7 +67,7 @@ The Automated Stock Control System works through the following steps:
 - Users may need basic computer knowledge.
 - Technical problems can temporarily interrupt the system.
 
-## 8. Technologies Used
+## 8. Technologies Used .
 
 An Automated Stock Control System can be developed using:
 
@@ -79,7 +79,7 @@ An Automated Stock Control System can be developed using:
 | SQL            | Managing database information       |
 | Git and GitHub | Version control and project storage |
 
-## 9. Applications
+## 9. Applications .
 
 This system can be used in supermarkets, retail shops, warehouses, pharmacies, shopping centres, and manufacturing businesses.
 
